@@ -1,0 +1,21 @@
+---
+id: context-inbox-queue
+title: 待审核 Inbox 清单
+updated: 2026-11-30T17:46:00+08:00
+---
+
+# 待审核 Inbox 清单（Pending Review）
+
+> Agent 自动写入 `00-inbox/_staging/` 的草稿或提出的 `06-wiki/` 晋升建议统一登记在此，方便集中确认、合并或清理。
+
+## 待审核外部资料草稿
+| 草稿文件 | 来源 URL / 文件 | 提炼状态 | 建议目标位置 | 登记时间 |
+| :--- | :--- | :--- | :--- | :--- |
+| [[00-inbox/_staging/2026-11-24-english-listening-speak-chunks-retell]] | 英文学习博主视频逐字稿（先说出口、画面直连、chunks 与关键词复述法，出处待补） | 已保留完整英文原文、要点提炼及“通用听力 vs 应试细节”边界标注（`reviewed_by_user: false`） | `06-wiki/sources/` 或 `02-areas/listening/` | 2026-11-24 18:01 |
+
+## 待确认个人隐性知识 / Wiki 修改提案
+| 提案/草稿 | 关联现场样本 | 拟动作（新建/升级/修改） | 登记时间 |
+| :--- | :--- | :--- | :--- |
+| 英语听力“第一语义抢占”高频熟词僻义清单 | [[00-inbox/_staging/draft-concept-english-listening-first-meaning-trap]] | 已生成草案（`draft` / `medium`），待审阅后落盘 `06-wiki/concepts/` 或 `02-areas/vocab-chunks/` | 2026-11-19 02:28 |
+| 视角联想与英文复述提示词草案 | [[00-inbox/_staging/draft-prompt-perspective-association-practice]] | 已生成试跑提示词草案，待实测后迭代定型 | 2026-11-24 19:22 |
+| CET-6 听力预读现场（2 张真题手写图） | [[01-projects/CET6-10天500分/2026-11-22-听力预读-2026年6月真题第一套]] | 已归档至 `03-resources/attachments/` 并关联全库 `[[03-resources/图片与练习总表.base]]`；待补实 [[01-projects/CET6-10天500分/识别废话的能力]] | 2026-11-22 12:54 |
