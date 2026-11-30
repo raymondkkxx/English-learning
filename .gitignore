@@ -1,0 +1,40 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+
+# Obsidian local workspace state (avoid noisy git diffs)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Local Agent push reminder / snooze cooldown state (keep repo history clean)
+_context/git-push-state.md
+
+# Large multimodal binaries (keep Markdown transcripts/descriptions & lightweight images in Git)
+# If you later enable Git LFS for media, replace these rules with `git lfs track` in .gitattributes.
+00-inbox/_staging/media/*.mp4
+00-inbox/_staging/media/*.mov
+00-inbox/_staging/media/*.avi
+00-inbox/_staging/media/*.mkv
+00-inbox/_staging/media/*.webm
+00-inbox/_staging/media/*.wav
+00-inbox/_staging/media/*.m4a
+00-inbox/_staging/media/*.mp3
+00-inbox/_staging/media/*.aac
+00-inbox/_staging/media/*.flac
+00-inbox/_staging/media/*.ogg
+
+03-resources/attachments/**/*.mp4
+03-resources/attachments/**/*.mov
+03-resources/attachments/**/*.avi
+03-resources/attachments/**/*.mkv
+03-resources/attachments/**/*.webm
+03-resources/attachments/**/*.wav
+03-resources/attachments/**/*.m4a
+03-resources/attachments/**/*.mp3
+03-resources/attachments/**/*.aac
+03-resources/attachments/**/*.flac
+03-resources/attachments/**/*.ogg

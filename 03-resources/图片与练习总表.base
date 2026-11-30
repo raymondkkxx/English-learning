@@ -1,0 +1,42 @@
+filters:
+  and:
+    - file.ext == "md"
+    - or:
+        - type == "practice-log"
+        - "!keywords.isEmpty()"
+properties:
+  file.name:
+    displayName: 练习/事件笔记
+  created:
+    displayName: 时间
+  project:
+    displayName: 所属项目
+  keywords:
+    displayName: 图片关键词
+  action:
+    displayName: 动作
+  feeling:
+    displayName: 体感/情绪
+  attachments:
+    displayName: 关联原图
+  related:
+    displayName: 双向关联
+views:
+  - type: table
+    name: 全部图片与练习
+    order:
+      - file.name
+      - created
+      - project
+      - keywords
+      - action
+      - feeling
+      - attachments
+  - type: cards
+    name: 卡片视图
+    order:
+      - file.name
+      - created
+      - project
+      - keywords
+      - feeling
