@@ -12,6 +12,7 @@ updated: 2026-11-30T17:46:00+08:00
 | 草稿文件 | 来源 URL / 文件 | 提炼状态 | 建议目标位置 | 登记时间 |
 | :--- | :--- | :--- | :--- | :--- |
 | [[00-inbox/_staging/2026-11-24-english-listening-speak-chunks-retell]] | 英文学习博主视频逐字稿（先说出口、画面直连、chunks 与关键词复述法，出处待补） | 已保留完整英文原文、要点提炼及“通用听力 vs 应试细节”边界标注（`reviewed_by_user: false`） | `06-wiki/sources/` 或 `02-areas/listening/` | 2026-11-24 18:01 |
+| [[00-inbox/_staging/2026-12-02-huang-zhizhong-expression-motivation-emotion]] | 对话粘贴整理稿（黄执中：如何寻找表达动机与情绪的作用，出处待补） | 已按模板保留逐字引用、方法框架与表达Wiki关联（`reviewed_by_user: false`） | `06-wiki/sources/` | 2026-12-02 14:50 |
 
 ## 待确认个人隐性知识 / Wiki 修改提案
 | 提案/草稿 | 关联现场样本 | 拟动作（新建/升级/修改） | 登记时间 |
