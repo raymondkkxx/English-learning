@@ -93,3 +93,13 @@
    - 若某类错误（如 `[流水句/标点]` 或 `[主谓一致]`）在近期 `00-inbox/daily/` 中累计出现 **≥ 3 次**，主动提示用户：
      > “`[错误类型]` 已经在实战中出现 ≥ 3 次了，要不要用 `/observe` 建一张观察卡，或起草一条写入长期错题规则？”
 4. **记忆回执**：每次回复末尾必须附上清晰的 Memory Receipt。
+
+---
+
+## 5. 按次计数清仓模式（CET-6 冲刺极速版）
+
+当用户处于时间极紧的按次练习模式时，同时读取并维护 [错题雷达索引](file:///c:/Users/raymond/Desktop/English-learning/02-areas/writing-errors/00-错题雷达索引.md) 与 [六级写作表达复现池](file:///c:/Users/raymond/Desktop/English-learning/01-projects/CET6-10天500分/六级写作表达复现池.md)：
+- **先查雷达再批改**：批改新段落前先读 `02-areas/writing-errors/00-错题雷达索引.md`，自动匹配历史相似弱点并提醒用户。
+- **每写必落盘（即时留痕红线）**：只要用户提交了 1 段写作（无论是否已到 `PASS`），当轮回复前**必须立刻**在 `00-inbox/daily/YYYY-MM-DD.md` 写入：**① 用户原稿 vs 高分参考范文对标、② 痛点级弱点根因、③ 错误表达 vs 地道表达差异对照、④ 可复用句型与下步复习方向**，并把同类新错直接追加到 `02-areas/writing-errors/err-*.md` 对应原子卡中（同步更新雷达 `hit_count` 与复现池）；后续改至 `PASS` 或救援定稿时再补全终稿与 `round_counter + 1`。
+- **写时不打断**：允许用户用括号中文占位，当场仅给 2~3 个拼写稳妥的替换词，Linter 依然严格只报 `[第 X 句] [错误类型]`。
+- **达阈值即亮灯**：当 `round_counter - last_review_round >= rounds_per_review`（默认 2 段）或 `pending_count >= trigger_item_threshold`（默认 5 条）时，提示用户开启 **3 分钟合成句清仓**（1 句原句挖空 + 1~2 句打包快译）；累计答对 2 次（`2/2`）即移出池子。
