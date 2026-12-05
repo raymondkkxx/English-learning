@@ -20,3 +20,4 @@ updated: 2026-11-30T17:46:00+08:00
 | 英语听力“第一语义抢占”高频熟词僻义清单 | [[00-inbox/_staging/draft-concept-english-listening-first-meaning-trap]] | 已生成草案（`draft` / `medium`），待审阅后落盘 `06-wiki/concepts/` 或 `02-areas/vocab-chunks/` | 2026-11-19 02:28 |
 | 视角联想与英文复述提示词草案 | [[00-inbox/_staging/draft-prompt-perspective-association-practice]] | 已生成试跑提示词草案，待实测后迭代定型 | 2026-11-24 19:22 |
 | CET-6 听力预读现场（2 张真题手写图） | [[01-projects/CET6-10天500分/2026-11-22-听力预读-2026年6月真题第一套]] | 已归档至 `03-resources/attachments/` 并关联全库 `[[03-resources/图片与练习总表.base]]`；待补实 [[01-projects/CET6-10天500分/识别废话的能力]] | 2026-11-22 12:54 |
+| 六级作文五大预测图与仿真出题 | [[01-projects/CET6-10天500分/2026-12-05-六级作文预测出题]] | 原图已归档至 `03-resources/attachments/2026-12-05-cet6-essay-predictions-01.jpg`，5 道仿真题已生成（`reviewed_by_user: false`） | 2026-12-05 02:56 |
