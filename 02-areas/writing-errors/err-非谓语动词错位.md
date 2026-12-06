@@ -4,8 +4,8 @@ title: err-非谓语动词错位
 type: error-card
 status: active
 created: 2026-12-06T00:22:00+08:00
-updated: 2026-12-06T23:45:00+08:00
-hit_count: 6
+updated: 2026-12-07T02:22:00+08:00
+hit_count: 7
 mastery: 0/2
 tags:
   - "#skill/writing"
@@ -36,3 +36,4 @@ related:
 | 12-06 理性消费 | `without think twice` | `without thinking twice` | 介词 `without` 后接动名词 `thinking` |
 | 12-06 理性消费 | `beneath obtain the feeling` | `beneath obtaining the feeling` | 介词 `beneath` 后接动名词，或直接简化为名词短语 |
 | 12-06 AI 理智使用 | `that they using ... and commiting ...` | `that they use ... and submit ...` | 从句核心谓语位误用 `-ing` 分词顶替真动词（注：同段 `without thinking twice` 已主动改对！） |
+| 12-07 线上社交与线下联结 | `it is ... actively having ... rather than do everything` | `it is ... reaching out ... rather than keeping to ourselves` | `rather than` 连接两个并列行为时词性必须一致（同为动名词 `-ing`），不能一边 `-ing` 一边原形 `do` |

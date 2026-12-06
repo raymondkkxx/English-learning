@@ -4,8 +4,8 @@ title: err-中式动宾与介宾搭配
 type: error-card
 status: active
 created: 2026-12-06T00:22:00+08:00
-updated: 2026-12-06T23:45:00+08:00
-hit_count: 13
+updated: 2026-12-07T02:22:00+08:00
+hit_count: 16
 mastery: 0/2
 tags:
   - "#skill/writing"
@@ -42,3 +42,5 @@ related:
 | 12-06 AI 理智使用 | `commiting those ready-made anwsers` | `submitting ready-made answers` | 交作业用 `submit / hand in`，`commit` 常配罪行/错误/承诺 |
 | 12-06 AI 理智使用 | `the ability of critical thinking is going down` | `capacity for critical thinking is weakening / eroding` | `capacity for` 比 `ability of` 地道；表达能力退化用 `weakening / eroding` 替代口语 `going down` |
 | 12-06 AI 理智使用 | `cultivating the critical thinking by assitance of AI` | `cultivating critical thinking with the assistance of AI` | 泛指抽象概念不加 `the`；固定短语是 `with the assistance of`（非 `by`） |
+| 12-07 线上社交与线下联结 | `With the social media` / `the collaborative mindset` | `With social media` / `a collaborative mindset` | 泛指不可数或抽象思维/媒介不特指加 `the`（`mindset` 为单数可数泛指用 `a`） |
+| 12-07 线上社交与线下联结 | `have this opion` / `untrust` / `having new friend` | `hold such a view` / `full of distrust` / `making new friends` | 观念不用 `have` 而用 `hold`；`untrust` 不能作形容词并列；交朋友不用 `have` 且 `friend` 单数不能裸奔 |

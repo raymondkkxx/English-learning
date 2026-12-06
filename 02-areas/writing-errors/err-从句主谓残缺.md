@@ -4,8 +4,8 @@ title: err-从句主谓残缺
 type: error-card
 status: active
 created: 2026-12-06T00:22:00+08:00
-updated: 2026-12-06T23:45:00+08:00
-hit_count: 8
+updated: 2026-12-07T02:22:00+08:00
+hit_count: 10
 mastery: 0/2
 tags:
   - "#skill/writing"
@@ -37,3 +37,4 @@ related:
 | 12-06 深度专注力 | `among who have lost ...` | `among those who have already lost ...` | 介词 `among` 后不能直接跟 `who`，需补先行词 `those` |
 | 12-06 深度专注力 | `is, in reality, that destory both our the capacity...` | `is that constant stimuli erode our capacity...` | `that` 从句后缺主语直接跟动词；`is` 与 `that` 间不加逗号；`our` 与 `the` 不能连用 |
 | 12-06 AI 理智使用 | `is that they using ... and commiting ...` | `is that they use ... and submit ...` | `that` 从句主语 `they` 后直接跟 `-ing` 分词，再次缺少真谓语动词（注：同段 S4 `is, in reality, that` 本次已成功守住未漏 `that`！） |
+| 12-07 线上社交与线下联结 | `is, in reality, that lose the opportunities...` / `it is ... rather than do everything...` | `is, in reality, that students lose ...` / `it is [doing A] rather than [doing B] that truly matters.` | ① `that` 后漏掉真主语直接接 `lose`；② `It is ...` 强调句漏掉了收尾的 `that + 真谓语` 骨架 |
