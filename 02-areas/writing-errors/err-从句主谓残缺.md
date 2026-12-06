@@ -4,8 +4,8 @@ title: err-从句主谓残缺
 type: error-card
 status: active
 created: 2026-12-06T00:22:00+08:00
-updated: 2026-12-06T00:31:00+08:00
-hit_count: 5
+updated: 2026-12-06T23:45:00+08:00
+hit_count: 8
 mastery: 0/2
 tags:
   - "#skill/writing"
@@ -34,3 +34,6 @@ related:
 | 12-06 理性消费 | `that young people making a purchase` | `that young people buy things` | `that` 从句主语后必须有真谓语动词，`-ing` 不能作谓语 |
 | 12-06 理性消费 | `is, in reality, a golden opportunity cames out` | `is, in reality, that a golden opportunity slips away` | `is` 后接完整事件需补表语从句引导词 `that` |
 | 12-06 `/review-errors` | `is, in reality, a golden opportunity slips away` | `is, in reality, that a golden opportunity slips away` | 搭配已写对，但 `is` 后接完整句子仍漏掉 `that` |
+| 12-06 深度专注力 | `among who have lost ...` | `among those who have already lost ...` | 介词 `among` 后不能直接跟 `who`，需补先行词 `those` |
+| 12-06 深度专注力 | `is, in reality, that destory both our the capacity...` | `is that constant stimuli erode our capacity...` | `that` 从句后缺主语直接跟动词；`is` 与 `that` 间不加逗号；`our` 与 `the` 不能连用 |
+| 12-06 AI 理智使用 | `is that they using ... and commiting ...` | `is that they use ... and submit ...` | `that` 从句主语 `they` 后直接跟 `-ing` 分词，再次缺少真谓语动词（注：同段 S4 `is, in reality, that` 本次已成功守住未漏 `that`！） |

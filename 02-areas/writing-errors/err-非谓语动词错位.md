@@ -4,8 +4,8 @@ title: err-非谓语动词错位
 type: error-card
 status: active
 created: 2026-12-06T00:22:00+08:00
-updated: 2026-12-06T00:22:00+08:00
-hit_count: 5
+updated: 2026-12-06T23:45:00+08:00
+hit_count: 6
 mastery: 0/2
 tags:
   - "#skill/writing"
@@ -35,3 +35,4 @@ related:
 | 12-06 理性消费 | `With ... make consumption effortless` | `With ... making consumption effortless` | `With + 宾语 + 宾补` 中，主动进行/状态用现在分词 `making` |
 | 12-06 理性消费 | `without think twice` | `without thinking twice` | 介词 `without` 后接动名词 `thinking` |
 | 12-06 理性消费 | `beneath obtain the feeling` | `beneath obtaining the feeling` | 介词 `beneath` 后接动名词，或直接简化为名词短语 |
+| 12-06 AI 理智使用 | `that they using ... and commiting ...` | `that they use ... and submit ...` | 从句核心谓语位误用 `-ing` 分词顶替真动词（注：同段 `without thinking twice` 已主动改对！） |
