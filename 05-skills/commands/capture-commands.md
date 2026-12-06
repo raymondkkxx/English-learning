@@ -11,4 +11,6 @@
 | `/observe <观察目标>` | `observation-tracker.md` | `/observe 社交中何时容易过度妥协` | 协商观察维度与低摩擦记录方式，创建 `observation-task` 卡片并纳入看板 |
 | `/recall <当前困境>` | `recall-and-review.md` | `/recall 要不要接这个外包` | 检索 `_context/` 与 `06-wiki/`，调出相关历史踩坑与个人决策原则 |
 | `/review [周/月]` | `recall-and-review.md` | `/review 本周` | 扫描近期 `daily/` 与 `_staging/`，提炼跨事件行为/情绪规律并清理待审队列 |
+| `/review-errors` | `review-errors.md` | `/review-errors` | 启动 3 分钟错题合成句清仓，针对高危语法卡与复现池做快译+挖空打分 |
+| `/practice` | `practice.md` | `/practice`（或 Linter 求救/范文后自动触发） | 诊断本次写作暴露问题、预判未来易卡壳词汇、并给出范文 4 步内化练习法 |
 | `/push-check` | `git-sync.md` | `/push-check` 或“帮我推了吧” | 扫描全仓（含 Obsidian 手工改动），按主题细粒度拟定 Commit 摘要；用户确认后执行提交并推送 |

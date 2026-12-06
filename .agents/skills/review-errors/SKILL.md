@@ -26,4 +26,4 @@ description: >-
    - Update `02-areas/writing-errors/00-错题雷达索引.md` and relevant `err-*.md` cards (including any newly exposed blind spots).
    - Append the `/review-errors` summary (score, passed/missed contrasts, next direction) to `00-inbox/daily/YYYY-MM-DD.md`.
    - If an error pattern reaches `2/2` mastery or repeats `>= 3` times, prompt the user to draft a `06-wiki/` promotion (always via `00-inbox/_staging/` two-stage confirmation).
-   - Always end with an explicit Memory Receipt.
+   - Always end with an explicit Memory Receipt containing **5 Recall Hooks** (5 concise Chinese-only recall questions sampled from `02-areas/vocab-chunks/考场易卡词汇缺口库.md`, pairing **action/prepositional forms** vs. **noun forms** where applicable without spoiling English answers).

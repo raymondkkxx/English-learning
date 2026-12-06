@@ -45,4 +45,4 @@
    - 在 `00-inbox/daily/YYYY-MM-DD.md` 追加 `## [HH:MM] /review-errors 3分钟清仓复盘`，记录本轮得分、过关/留级项、机制对比及下步复习方向。
 3. **Wiki 晋升提醒**：
    - 若某类错因达到 `2/2` 彻底过关，或累计出现 `>= 3` 次仍高频反复，主动询问用户是否起草一份长期规则/概念卡放入 `00-inbox/_staging/` 审阅后晋升 `06-wiki/`。
-4. **记忆回执**：回复末尾必须附上清晰的 Memory Receipt。
+4. **记忆回执（含 5 个双形态回忆提问钩子）**：回复末尾必须附上清晰的 Memory Receipt，并从 [考场易卡词汇缺口库](file:///c:/Users/raymond/Desktop/English-learning/02-areas/vocab-chunks/考场易卡词汇缺口库.md) 中抽选 **5 个中文回忆提问钩子**（优先成对考“① 动作/介词形式 vs ② 名词形式”，不剧透英文答案）附在回执下方辅助主动回忆。
