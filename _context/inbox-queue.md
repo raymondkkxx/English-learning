@@ -1,7 +1,7 @@
 ---
 id: context-inbox-queue
 title: 待审核 Inbox 清单
-updated: 2026-12-06T23:13:00+08:00
+updated: 2026-12-07T23:53:00+08:00
 ---
 
 # 待审核 Inbox 清单（Pending Review）
@@ -23,3 +23,4 @@ updated: 2026-12-06T23:13:00+08:00
 | 六级作文五大预测图与仿真出题 | [[01-projects/CET6-10天500分/2026-12-05-六级作文预测出题]] | 原图已归档至 `03-resources/attachments/2026-12-05-cet6-essay-predictions-01.jpg`，5 道仿真题已生成（`reviewed_by_user: false`） | 2026-12-05 02:56 |
 | 六级作文五大预测作战台（二次归档） | [[01-projects/CET6-10天500分/2026-12-06-六级作文预测出题与作战台]] | 原图已归档至 `03-resources/attachments/2026-12-06-cet6-essay-predictions-01.jpg`，整合 5 题仿真命题、既往进度与错题雷达（`reviewed_by_user: false`） | 2026-12-06 23:13 |
 | 2026年12月六级作文考前预测与7道冲刺题单 | [[01-projects/CET6-10天500分/2026-12-07-六级作文考前预测冲刺题单]] | 避开前 5 题重复，补齐 4 大方向与 7 道高仿真模拟题及清仓词条匹配（`reviewed_by_user: false`） | 2026-12-07 00:05 |
+| `spend + 时间 + doing` 观察卡草案 | [[00-inbox/_staging/draft-observation-spend-time-doing]] | `E6` 第 3 次复发，已起草观察任务卡（含 20 秒回扫防线），待审阅后决定是否落盘 `02-areas/observations/` | 2026-12-07 23:53 |
